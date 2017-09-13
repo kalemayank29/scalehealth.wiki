@@ -10,3 +10,6 @@
 * String photoId
 * String note
 * String[] documents
+
+## Methods
+* Getters and Setters
