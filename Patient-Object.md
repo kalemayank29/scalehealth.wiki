@@ -10,6 +10,7 @@
 * String photoId
 * String note
 * String[] documents
+* // Whatever else is required for Chat
 
 ## Methods
 * Getters and Setters
