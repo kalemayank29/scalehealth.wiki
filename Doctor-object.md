@@ -8,7 +8,7 @@
 * FLOAT latitude
 * FLOAT longitude
 * STRING name
-* LONG phone
+* STRING phone
 * STRING username
 * STRING password
 
